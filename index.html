@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: whitesmoke;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            padding: 10px;
+            width: auto;
+            max-width: 400px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .container p {
+            font-size: 14px;
+            color: rgba(255, 0, 0, 0.587);
+        }
+
+        .card {
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            padding: 10px;
+            box-shadow: 0px 10px 12px 0px rgb(205, 199, 199);
+            background-color: white;
+            overflow: hidden;
+        }
+
+        .card div b {
+            color: dodgerblue;
+        }
+
+        .btns {
+            display: flex;
+            flex-direction: row;
+            width: 400px;
+            height: 40px;
+            position: fixed;
+            top: 90%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            overflow-y: hidden;
+            overflow-x: scroll;
+            gap: 4px;
+            padding: 5px;
+            background-color: white;
+            border: 2px solid gainsboro;
+            border-radius: 50px;
+        }
+
+        .btns button {
+            background-color: dodgerblue;
+            color: white;
+            border-radius: 50px;
+            border: 1px solid black;
+            padding: 6px 16px;
+            border: none;
+            outline: none;
+            min-width: 110px;
+        }
+
+        .btns button:hover {
+            background-color: rgba(30, 143, 255, 0.784);
+            transition: 0.1s linear all;
+            cursor: pointer;
+        }
+
+        .btns button:active {
+            transition: 0.1s linear all;
+            transform: translateY(1px);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div id="card" class="card">
+            <div id="name"><b>Name:</b> Abdul Wahab</div>
+            <div id="role"><b>Role:</b> Software Engineer</div>
+            <div id="desc"><b>Description:</b> A software engineer with 5+ years of experience in programming languages.
+            </div>
+        </div>
+
+        <p>Warning: If the page is refreshed, your changes may be reset.</p>
+    </div>
+
+    <div class="btns">
+        <button onclick="hideCard()">Hide Card</button>
+        <button onclick="showCard()">Show Card</button>
+        <button onclick="changeName()">Change Name</button>
+        <button onclick="changeRole()">Change Role</button>
+        <button onclick="changeDesc()">Change Desc</button>
+        <button onclick="changeBackground()">Change BGColor</button>
+        <button onclick="changeTextColor()">Change Color</button>
+        <button onclick="increaseFontSize()">Inc Font Size</button>
+        <button onclick="boldText()">Bold Text</button>
+        <button onclick="addBorder()">Add Border</button>
+        <button onclick="roundedBorder()">Border Rounded</button>
+        <button onclick="centerText()">Center Text</button>
+        <button onclick="addPadding()">Add Padding</button>
+        <button onclick="addMargin()">Add Margin</button>
+    </div>
+
+    <script>
+        // Global Variables
+        let card = document.getElementById('card');
+        let name = document.getElementById('name');
+        let role = document.getElementById('role');
+        let desc = document.getElementById('desc');
+
+        function showCard() {
+            card.style.display = "flex";
+            card.style.flexDirection = "column";
+        }
+
+        function hideCard() {
+            card.style.display = "none";
+        }
+
+        function changeName() {
+            var newName = prompt("Enter Value Of New Name");
+            name.innerHTML = "<b>Name: </b>" + newName;
+        }
+
+        function changeRole() {
+            var newRole = prompt("Enter Value Of New Role");
+            role.innerHTML = "<b>Role: </b>" + newRole;
+        }
+
+        function changeDesc() {
+            var newDesc = prompt("Enter Value Of New Desc");
+            desc.innerHTML = "<b>Desc: </b>" + newDesc;
+        }
+
+        function changeBackground() {
+            var newBackground = prompt("Enter Value Of Background Color");
+            card.style.backgroundColor = newBackground;
+        }
+
+        function changeTextColor() {
+            var newTextColor = prompt("Enter Value Of Text Color");
+            card.style.color = newTextColor;
+        }
+
+        function increaseFontSize() {
+            var increasedFontSize = prompt("Enter Value Of Font Size (without px)");
+            card.style.fontSize = increasedFontSize + "px";
+        }
+
+        function boldText() {
+            card.style.fontWeight = 600;
+        }
+
+        function addBorder() {
+            var borderSize = prompt("Border Size in Pixels (without px)");
+            var borderColor = prompt("Border Color");
+            card.style.border = `${borderSize}px solid ${borderColor}`;
+        }
+
+        function roundedBorder() {
+            var roundedBorder = prompt("Border Radius Value (without px)");
+            card.style.borderRadius = roundedBorder + "px";
+        }
+
+        function centerText() {
+            card.style.textAlign = "center";
+        }
+
+        function addPadding() {
+            var paddingVal = prompt("Enter Value Of Padding (without px)");
+            card.style.padding = paddingVal + "px";
+        }
+
+        function addMargin() {
+            var marginVal = prompt("Enter Value Of Margin (without px)");
+            card.style.margin = marginVal + "px";
+        }
+
+    </script>
+</body>
+
+</html>

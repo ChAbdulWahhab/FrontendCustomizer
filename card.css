@@ -1,0 +1,86 @@
+body {
+    font-family: "Inter", sans-serif;
+    background-color: whitesmoke;
+}
+
+.warn {
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgba(255, 0, 0, 0.745);
+    font-size: 14px;
+}
+
+.card {
+    background-color: white;
+    width: 500px;
+    height: 250px;
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0px 10px 20px 0px rgb(214, 210, 210);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card-det {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-transform: uppercase;
+}
+
+.card-det div b {
+    color: #14cd3c;
+}
+
+.card .img,
+.img img {
+    width: 30px;
+    height: 30px;
+    position: relative;
+    left: 230px;
+    top: 4px;
+    object-fit: cover;
+}
+
+.card .line {
+    background-color: #14cd3c;
+    height: 7px;
+    width: auto;
+}
+
+.nav {
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 5px;
+    overflow-y: hidden;
+    overflow-x: scroll;
+    width: 500px;
+    height: 40px;
+    display: flex;
+    gap: 2px;
+}
+
+.nav button {
+    background-color: rgb(230, 225, 225);
+    color: black;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    padding: 10px 12px;
+    min-width: 120px;
+    box-shadow: 0px 3px 0px 0px #484848;
+    cursor: pointer;
+}
+
+.nav button:active {
+    background-color: rgb(235, 231, 231);
+    box-shadow: 0px 2px 0px 0px #484848;
+    transform: translateY(1px);
+}
